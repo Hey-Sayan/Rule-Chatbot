@@ -1,0 +1,34 @@
+# config/settings.yaml
+
+app:
+  name: "rule-first-chatbot"
+  environment: "dev"
+
+ml:
+  enabled: true
+  min_confidence: 0.75
+  clarification_confidence: 0.40
+  timeout_ms: 120
+
+rules:
+  regex_first: true
+  allow_keyword_fallback: true
+
+sessions:
+  enabled: true
+  expiry_minutes: 30
+
+logging:
+  level: "INFO"
+  pii_masking: true
+
+observability:
+  traces_enabled: true
+  metrics_enabled: true
+
+channels:
+  supported:
+    - web
+    - mobile
+    - whatsapp
+    - api

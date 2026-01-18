@@ -1,0 +1,25 @@
+# config/priorities.yaml
+
+system_intents:
+  critical_human_handoff: 0
+  greetings: 1
+  goodbyes: 2
+  gratitude: 3
+  empty_input: 4
+  repeated_messages: 5
+  critical_sentiment_escalation: 11
+  profanity: 8
+  bot_breaking_inputs: 9
+  language_detection: 10
+  fallback_unhandled: 99
+
+business_intents:
+  job_application_process: 20
+  job_openings_inquiry: 21
+  internship_opportunities: 22
+  application_status_guidance: 23
+  interview_process_details: 24
+  offer_letter_information: 25
+  technical_support_contact: 26
+  business_hours_information: 27
+  office_location: 28
